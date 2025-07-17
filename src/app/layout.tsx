@@ -41,7 +41,7 @@ export default function RootLayout({
     '@type': 'Organization',
     'name': 'Nexovate Solution',
     'url': 'https://www.nexovatesolution.com',
-    'logo': 'https://www.nexovatesolution.com/logo.png',
+    'logo': 'https://www.nexovatesolution.com/Nexovate-logo.png',
     'contactPoint': [
       {
         '@type': 'ContactPoint',

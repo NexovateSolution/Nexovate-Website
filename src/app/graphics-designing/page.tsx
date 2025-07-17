@@ -118,12 +118,17 @@ export default function GraphicsDesignPage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {[ 
-              { src: "/images/graphics/portfolio-1.jpg", alt: "Brand identity design" },
-              { src: "/images/graphics/portfolio-2.jpg", alt: "Marketing material design" },
-              { src: "/images/graphics/portfolio-3.jpg", alt: "UI/UX design for a mobile app" },
+              { src: "/asset/fasion-design.jpg", alt: "Fashion Design", description: "A vibrant and modern design for a fashion campaign." },
+              { src: "/asset/airlines suggestion.jpg", alt: "Airlines Branding Mockup", description: "Conceptual branding and livery for a new airline branding." },
+              { src: "/asset/Ethio-athlete.jpg", alt: "Ethio-Athlete Promotional Poster", description: "A dynamic poster design celebrating an Ethiopian athlete." },
             ].map((item, index) => (
-              <div key={index} className="rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
-                <Image src={item.src} alt={item.alt} width={500} height={400} className="w-full h-auto object-cover" />
+              <div key={index} className="bg-background rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow flex flex-col">
+                <div className="relative w-full h-80"> {/* Fixed height container */}
+                  <Image src={item.src} alt={item.alt} layout="fill" objectFit="cover" />
+                </div>
+                <div className="p-4 flex-grow">
+                  <p className="text-muted-foreground text-center">{item.description}</p>
+                </div>
               </div>
             ))}
           </div>

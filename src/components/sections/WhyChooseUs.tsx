@@ -95,7 +95,7 @@ export function WhyChooseUs() {
                 <div className="text-center">
                   <div className="w-40 h-40 mx-auto mb-6 relative rounded-full border-4 border-white dark:border-slate-300 shadow-lg overflow-hidden">
                     <Image
-                      src="/logo3.png"
+                      src="/Nexovate-logo.png"
                       alt="Nexovate Solution team working on a project"
                       layout="fill"
                       objectFit="contain"

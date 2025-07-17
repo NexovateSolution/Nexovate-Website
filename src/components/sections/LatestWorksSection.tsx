@@ -10,36 +10,49 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 const portfolioItems = [
   {
     id: 1,
-    title: "Chef Yohanis Group Restaurants",
-    category: "WEBSITE DESIGN",
-    description: "Immerse yourself in a culinary journey like no other with Chef Yohanis Group Restaurants. We designed their website to reflect the essence of their offerings, inviting you to experience a lifetime of exquisite flavors and unforgettable moments in Addis Ababa.",
-    image: "https://ext.same-assets.com/3178240671/2276574670.webp",
-    link: "https://cygrouprestaurants.com/"
+    title: "Dani Juice Bar Website",
+    category: "BAR AND RESTURANT WEBSITE",
+    description: "A stunning website for a local juice bar, showcasing their fresh products and vibrant brand.",
+    image: "/asset/Dani juice Screenshot.jpg",
+    link: "#",
+    type: "image",
   },
   {
     id: 2,
-    title: "Ecommerce Store",
-    category: "E-COMMERCE",
-    description: "A complete online shopping platform developed for a local Ethiopian business, featuring secure payment integration, product catalog management, and a user-friendly mobile interface.",
-    image: "https://placehold.co/600x400/1e40af/ffffff?text=Ecommerce",
-    link: "#"
+    title: "Hotel Booking Website",
+    category: "HOTEL WEBSITE",
+    description: "A comprehensive booking platform for a hotel, featuring room previews, availability, and online reservations.",
+    image: "/asset/Hotel-website Screenshot.jpg",
+    link: "#",
+    type: "image",
   },
   {
     id: 3,
-    title: "Travel Agency Portal",
-    category: "TOURISM WEBSITE",
-    description: "An engaging and informative website for a leading Ethiopian travel agency, showcasing tour packages, destination guides, and seamless booking functionality.",
-    image: "https://placehold.co/600x400/166534/ffffff?text=Travel+Portal",
-    link: "#"
+    title: "Real-time AI Chatbot",
+    category: "CHATBOT",
+    description: "An intelligent, real-time chatbot integrated into a customer service platform to provide instant support.",
+    image: "/asset/Real-time chatbot Screenshot2.jpg",
+    link: "#",
+    type: "image",
   },
   {
     id: 4,
-    title: "Real Estate Platform",
-    category: "PROPERTY WEBSITE",
-    description: "A comprehensive real estate platform featuring property listings, advanced search filters, interactive maps, and agent profiles for a major Ethiopian developer.",
-    image: "https://placehold.co/600x400/b91c1c/ffffff?text=Real+Estate",
-    link: "#"
-  }
+    title: "Binu Photography",
+    category: "PHOTOGRAPHY",
+    description: "Professional photography services to capture stunning visuals for personal and business use.",
+    image: "/asset/Binu photography Screenshot.jpg",
+    link: "#",
+    type: "image",
+  },
+  {
+    id: 5,
+    title: "Promotional Video",
+    category: "VIDEO PRODUCTION",
+    description: "An engaging promotional video showcasing our client's services and brand story.",
+    videoUrl: "https://www.youtube.com/embed/ljX73VfbMW8",
+    link: "https://youtu.be/ljX73VfbMW8",
+    type: "video",
+  },
 ];
 
 export function LatestWorksSection() {
@@ -83,14 +96,25 @@ export function LatestWorksSection() {
                 <CarouselItem key={item.id}>
                   <div className="flex flex-col lg:flex-row items-center gap-8 p-1">
                     <div className="w-full lg:w-1/2 lg:order-last">
-                      <div className="relative aspect-video w-full overflow-hidden rounded-lg shadow-2xl">
-                        <Image
-                          src={item.image}
-                          alt={item.title}
-                          layout="fill"
-                          objectFit="cover"
-                          className="transition-transform duration-300 ease-in-out hover:scale-105"
-                        />
+                      <div className="relative aspect-video w-full overflow-hidden rounded-lg shadow-2xl bg-black">
+                        {item.type === 'video' ? (
+                          <iframe
+                            src={item.videoUrl}
+                            title={item.title}
+                            frameBorder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen
+                            className="absolute top-0 left-0 w-full h-full"
+                          ></iframe>
+                        ) : (
+                          <Image
+                            src={item.image!}
+                            alt={item.title}
+                            layout="fill"
+                            objectFit="cover"
+                            className="transition-transform duration-300 ease-in-out hover:scale-105"
+                          />
+                        )}
                       </div>
                     </div>
                     <div className="w-full lg:w-1/2">
@@ -104,11 +128,13 @@ export function LatestWorksSection() {
                         <p className="text-slate-400 dark:text-slate-300 mb-6 leading-relaxed">
                           {item.description}
                         </p>
-                        <Button asChild className="bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-white hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors">
-                          <Link href={item.link} target="_blank" rel="noopener noreferrer">
-                            Open Website
-                          </Link>
-                        </Button>
+                        {item.type === 'video' && (
+                          <Button asChild className="bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-white hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors">
+                            <Link href={item.link} target="_blank" rel="noopener noreferrer">
+                              Watch on YouTube
+                            </Link>
+                          </Button>
+                        )}
                       </div>
                     </div>
                   </div>

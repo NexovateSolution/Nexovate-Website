@@ -31,39 +31,37 @@ interface ProServiceOption {
 
 // Data for calculator
 const websiteTypes: WebsiteType[] = [
-  { name: "Basic Company", price: 7000 },
-  { name: "E-commerce website", price: 20000 },
-  { name: "Real Estate websites", price: 23000 },
-  { name: "Listing websites", price: 23000 },
-  { name: "Freelance website", price: 27000 },
-  { name: "Hospital website", price: 15000 },
-  { name: "Online Course website", price: 25000 },
-  { name: "News and Articles website", price: 15000 },
-  { name: "Hotel website", price: 25000 },
-  { name: "Restaurant and Cafe website", price: 18000 },
-  { name: "Portfolio website", price: 7000 },
-  { name: "Fashion website", price: 10000 },
+  { name: "Basic Company", price: 20000 },
+  { name: "E-commerce website", price: 40000 },
+  { name: "Real Estate websites", price: 50000 },
+  { name: "Hospital website", price: 50000 },
+  { name: "Online Course website", price: 60000 },
+  { name: "News and Articles website", price: 50000 },
+  { name: "Hotel website", price: 80000 },
+  { name: "Restaurant and Cafe website", price: 60000 },
+  { name: "Portfolio website", price: 20000 },
+  { name: "Fashion website", price: 70000 },
 ];
 
 const pageOptions: PageOption[] = [
-  { name: "About us", price: 1000 },
-  { name: "Contact us", price: 1000 },
-  { name: "Services page", price: 1000 },
+  { name: "About us", price: 5000 },
+  { name: "Contact us", price: 5000 },
+  { name: "Services page", price: 5000 },
 ];
 
 const paymentSystemOptions: PaymentSystemOption[] = [
-  { name: "Telebirr Payment", price: 3000 },
-  { name: "International Payments", price: 5000 },
+  { name: "Telebirr Payment", price: 30000 },
+  { name: "Chapa Payment", price: 20000 },
+  { name: "International Payments", price: 30000 },
 ];
 
 const proServiceOptions: ProServiceOption[] = [
-  { name: "SEO (Search Engine Optimization)", price: 4000 },
-  { name: "Google Analytics", price: 3000 },
-  { name: "Website Content Creation", price: 4000 },
-  { name: "Blog Platform", price: 3000 },
+  { name: "SEO (Search Engine Optimization)", price: 10000 },
+  { name: "Google Analytics", price: 5000 },
+  { name: "Website Content Creation", price: 20000 },
+  { name: "Blog Platform", price: 5000 },
   { name: "Membership", price: 5000 },
-  { name: "Booking", price: 6000 },
-  { name: "Multi Vendor for E-commerce", price: 8000 },
+  { name: "Booking", price: 20000 },
 ];
 
 export function PriceCalculator() {
@@ -86,7 +84,7 @@ export function PriceCalculator() {
     });
 
     // Add additional pages
-    total += additionalPages * 1000;
+    total += additionalPages * 5000;
 
     // Add payment systems
     selectedPaymentSystems.forEach(paymentName => {
@@ -101,7 +99,7 @@ export function PriceCalculator() {
     });
 
     // Add additional languages
-    total += additionalLanguages * 5000;
+    total += additionalLanguages * 10000;
 
     setTotalPrice(total);
   }, [
@@ -261,7 +259,7 @@ export function PriceCalculator() {
                   <AccordionItem value="languages" className="border dark:border-slate-700 rounded-lg">
                     <AccordionTrigger className="px-4 text-lg">Multi-Language Support</AccordionTrigger>
                     <AccordionContent className="p-4">
-                      <Label htmlFor="additional-languages">Additional Languages (e.g., Amharic, Oromo)</Label>
+                      <Label htmlFor="additional-languages">Additional Languages (e.g., Amharic, Afan Oromo)</Label>
                       <Input
                         id="additional-languages"
                         type="number"
@@ -310,7 +308,7 @@ export function PriceCalculator() {
                     {additionalPages > 0 && (
                       <div className="flex justify-between">
                         <span>{additionalPages} Additional Page(s)</span>
-                        <span>{(additionalPages * 1000).toLocaleString()} Birr</span>
+                        <span>{(additionalPages * 5000).toLocaleString()} Birr</span>
                       </div>
                     )}
 

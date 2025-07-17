@@ -29,10 +29,10 @@ export function OurTeamSection() {
           <div className="lg:w-1/2 flex flex-col items-center justify-center p-8 bg-slate-50 dark:bg-slate-800 rounded-lg shadow-xl mt-8 lg:mt-0">
             <div className="relative w-32 h-32 md:w-40 md:h-40 mb-6">
               <Image
-                src="/logo .png" // Assuming logo is in public folder and named "logo .png"
+                src="/Nexovate-logo.png" 
                 alt="Nexovate Solution Logo"
                 layout="fill"
-                objectFit="contain" // Use 'contain' if the logo isn't square or to prevent cropping
+                objectFit="contain" 
               />
             </div>
             <h3 className="text-2xl font-semibold text-slate-700 dark:text-white mb-2">Nexovate Solution</h3>

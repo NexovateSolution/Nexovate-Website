@@ -4,28 +4,28 @@ import { Star } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Sarah Johnson",
-    title: "CEO of TechSavvy Solutions",
-    avatar: "https://i.pravatar.cc/150?u=a042581f4e29026704d",
+    name: "Mulugeta Haile",
+    title: "Manager at Blue Nest Hotel",
+    avatar: "",
     rating: 5,
     quote:
-      "Nexovate transformed our digital presence with a stunning website and a powerful app. Their team's expertise and dedication are second to none. The results speak for themselves - our user engagement has skyrocketed!",
+      "Nexovate transformed our digital presence with a stunning website. Their team's expertise and dedication are second to none. The results speak for themselves - our user engagement has skyrocketed!",
   },
   {
-    name: "Michael Chen",
-    title: "Founder of Creative Minds Agency",
-    avatar: "https://i.pravatar.cc/150?u=a042581f4e29026705d",
+    name: "Aynalem Tafese",
+    title: "Manager at Ethiopian Defense Force Officers Club",
+    avatar: "",
+    rating: 5,
+    quote:
+      "Nexovate elevated our online visibility with expert SEO and transformed our social media presence into a true engagement engine. Their strategic approach and creative content made a measurable difference.",
+  },
+  {
+    name: "Biruk Adane",
+    title: "Marketing Director at Dani Juice Bar",
+    avatar: "",
     rating: 5,
     quote:
       "The UI/UX design work from Nexovate is simply outstanding. They have a remarkable ability to blend aesthetics with functionality, creating an experience that our users love. Highly recommended for any design project.",
-  },
-  {
-    name: "David Rodriguez",
-    title: "Marketing Director at MarketBoost",
-    avatar: "https://i.pravatar.cc/150?u=a042581f4e29026706d",
-    rating: 5,
-    quote:
-      "Their digital marketing and SEO services have been a game-changer for us. We've seen a significant increase in organic traffic and lead generation since partnering with Nexovate. A truly results-driven team.",
   },
 ];
 

@@ -45,10 +45,10 @@ export function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
             <Image
-              src="/logo3.png"
+              src="/Nexovate-logo.png"
               alt="Nexovate Solution Logo"
-              width={40}
-              height={40}
+              width={60}
+              height={60}
               className="mr-2"
             />
             <span className="text-xl font-bold">Nexovate</span>

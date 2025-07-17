@@ -38,10 +38,12 @@ const RedditIcon = (props: React.SVGProps<SVGSVGElement>) => (
 
 export function Footer() {
   const services = [
-    { name: "Website Design", href: "/website-design-and-hosting" },
-    { name: "App Development", href: "/app-development" },
-    { name: "SEO Services", href: "/seo-services-in-ethiopia" },
-    { name: "Graphics Design", href: "/graphics-designing" },
+    { name: "Website Design and Hosting", href: "/website-design-and-hosting" },
+    { name: "SEO (Search Engine Optimization)", href: "/seo-services-in-ethiopia" },
+    { name: "Mobile App Development", href: "/app-development" },
+    { name: "Graphics Designing", href: "/graphics-designing" },
+    { name: "Social Media Management", href: "/social-media-management" },
+    { name: "Photography and Videography", href: "/photography-and-videography" },
   ];
 
   const companyLinks = [
@@ -69,21 +71,21 @@ export function Footer() {
   return (
     <footer className="bg-slate-900 text-slate-300">
       <div className="container mx-auto px-4 pt-16 pb-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Logo and Company Info */}
           <div className="space-y-4 md:col-span-2 lg:col-span-1">
             <Link href="/" className="flex items-center space-x-2">
               <Image
-                src="/logo.svg"
+                src="/Nexovate-logo.png"
                 alt="Nexovate Solution Logo"
-                width={50}
-                height={50}
+                width={60}
+                height={60}
               />
               <span className="text-2xl font-bold text-white">Nexovate</span>
             </Link>
             <p className="text-sm">
               Empowering Ethiopian businesses with cutting-edge technology and digital solutions.
-            </p>
+            </p> 
             <div className="pt-2 space-y-3">
               <div className="flex space-x-3">
                 {socialLinksRow1.map((social) => (
