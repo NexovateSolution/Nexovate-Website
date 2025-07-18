@@ -118,13 +118,21 @@ export default function GraphicsDesignPage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {[ 
-              { src: "/asset/fasion-design.jpg", alt: "Fashion Design", description: "A vibrant and modern design for a fashion campaign." },
-              { src: "/asset/airlines suggestion.jpg", alt: "Airlines Branding Mockup", description: "Conceptual branding and livery for a new airline branding." },
-              { src: "/asset/Ethio-athlete.jpg", alt: "Ethio-Athlete Promotional Poster", description: "A dynamic poster design celebrating an Ethiopian athlete." },
+              { src: "/asset/fasion-design.jpg", alt: "Fashion Design", description: "A vibrant and modern design for a fashion campaign.", blurDataURL: "/asset/fasion-design.jpg" },
+              { src: "/asset/airlines suggestion.jpg", alt: "Airlines Branding Mockup", description: "Conceptual branding and livery for a new airline branding.", blurDataURL: "/asset/airlines suggestion.jpg" },
+              { src: "/asset/Ethio-athlete.jpg", alt: "Ethio-Athlete Promotional Poster", description: "A dynamic poster design celebrating an Ethiopian athlete.", blurDataURL: "/asset/Ethio-athlete.jpg" },
             ].map((item, index) => (
               <div key={index} className="bg-background rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow flex flex-col">
                 <div className="relative w-full h-80"> {/* Fixed height container */}
-                  <Image src={item.src} alt={item.alt} layout="fill" objectFit="cover" />
+                  <Image 
+                    src={item.src} 
+                    alt={item.alt} 
+                    layout="fill" 
+                    objectFit="cover" 
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    placeholder="blur"
+                    blurDataURL={item.blurDataURL}
+                  />
                 </div>
                 <div className="p-4 flex-grow">
                   <p className="text-muted-foreground text-center">{item.description}</p>

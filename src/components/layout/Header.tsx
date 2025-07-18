@@ -161,9 +161,9 @@ export function Header() {
               <span className="text-sm text-slate-400">Switch Theme</span>
               <ThemeToggle />
             </div>
-            <Button asChild variant="outline" className="w-full justify-start">
-              <Link href="/get-a-quote" onClick={() => setIsMenuOpen(false)}>Request Order</Link>
-            </Button>
+            <Button asChild className="w-full bg-primary text-primary-foreground hover:bg-primary/90">
+  <Link href="/get-a-quote" onClick={() => setIsMenuOpen(false)}>Request Order</Link>
+</Button>
           </div>
         </div>
       </div>

@@ -117,7 +117,7 @@ export default function SocialMediaManagementPage() {
             Let Nexovate Solution manage your social media, so you can focus on running your business. Let's talk!
           </p>
           <Button asChild size="lg" className="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4">
-            <Link href="/request-a-quote">Schedule a Consultation</Link>
+            <Link href="/get-a-quote">Schedule a Consultation</Link>
           </Button>
         </div>
       </section>

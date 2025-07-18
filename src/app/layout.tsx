@@ -11,6 +11,9 @@ export const metadata: Metadata = {
     template: `%s | Nexovate Solution`,
   },
   description: "Nexovate Solution is a leading tech Solution Company in Ethiopia offering diverse tech solution and Development services including web/app development, SEO, and digital marketing.",
+  icons: {
+    icon: '/Nexovate-logo.png',
+  },
   openGraph: {
     title: "Nexovate Solution - Leading Tech Solutions in Ethiopia",
     description: "Empowering Ethiopian businesses with cutting-edge technology and digital solutions.",
@@ -25,9 +28,6 @@ export const metadata: Metadata = {
     ],
     locale: "en_US",
     type: "website",
-  },
-  icons: {
-    icon: '/favicon.ico',
   },
 };
 

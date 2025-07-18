@@ -308,7 +308,7 @@ export function PriceCalculator() {
                     {additionalPages > 0 && (
                       <div className="flex justify-between">
                         <span>{additionalPages} Additional Page(s)</span>
-                        <span>{(additionalPages * 5000).toLocaleString()} Birr</span>
+                        <span>{(additionalPages * 1000).toLocaleString()} Birr</span>
                       </div>
                     )}
 

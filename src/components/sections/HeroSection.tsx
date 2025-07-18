@@ -15,11 +15,11 @@ export function HeroSection() {
           <p className="text-lg md:text-xl text-slate-300 mb-10">
             Nexovate Solution delivers stunning websites, powerful apps, and strategic digital services. Let's build your digital future, together.
           </p>
-          <div className="flex flex-wrap justify-center gap-4">
-            <Button asChild size="lg" className="w-full sm:w-auto bg-blue-600 hover:bg-blue-700 text-white px-8 py-3">
+          <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
+            <Button asChild size="lg" className="w-full sm:w-auto bg-blue-600 hover:bg-blue-700 text-white">
               <Link href="#price-calculator">Price Calculator</Link>
             </Button>
-            <Button asChild size="lg" className="text-white bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 transform hover:scale-105">
+            <Button asChild size="lg" className="w-full sm:w-auto text-white bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 transition-all duration-300">
               <Link href="/get-a-quote">Request Order</Link>
             </Button>
           </div>
