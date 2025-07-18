@@ -10,9 +10,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/contact',
     '/get-a-quote',
     '/website-design-and-hosting',
-    '/facebook-advertising-in-ethiopia',
-    '/instagram-advertising-in-ethiopia',
-    '/google-advertising-in-ethiopia',
+    '/app-development',
+    '/seo-services-in-ethiopia',
+    '/graphics-designing',
+    '/social-media-management',
+    '/photography-and-videography'
   ];
 
   const sitemapEntries = pages.map((page) => ({
