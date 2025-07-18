@@ -24,3 +24,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return sitemapEntries;
 }
+
+// Run the following command in your terminal to check the status of your local Git repository.
+// git status
