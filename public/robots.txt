@@ -2,4 +2,6 @@
 User-agent: *
 Allow: /
 
+# Trigger a new deployment after fixing Vercel permissions
+# Sitemap
 Sitemap: https://www.nexovatesolution.com/sitemap.xml
