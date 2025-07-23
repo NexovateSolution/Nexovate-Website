@@ -151,7 +151,7 @@ export default function GraphicsDesignPage() {
             Let's create something amazing together. Partner with Nexovate Solution to bring your creative vision to life.
           </p>
           <Button asChild size="lg" className="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4">
-            <Link href="/request-a-quote">Get a Free Quote</Link>
+            <Link href="/get-a-quote">Get a Free Quote</Link>
           </Button>
         </div>
       </section>

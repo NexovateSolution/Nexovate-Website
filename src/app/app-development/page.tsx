@@ -160,7 +160,7 @@ export default function AppDevelopmentPage() {
             Let's turn your idea into a reality. Contact us today to discuss your project with our team of experts.
           </p>
           <Button asChild size="lg" className="bg-white text-blue-600 hover:bg-slate-100 font-bold px-8 py-3">
-            <Link href="/contact">Request a Free Quote</Link>
+            <Link href="/get-a-quote">Request a Free Quote</Link>
           </Button>
         </div>
       </section>

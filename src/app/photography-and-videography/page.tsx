@@ -115,7 +115,7 @@ export default function PhotographyVideographyPage() {
             Let's discuss how our photography and videography services can elevate your brand. Get in touch today!
           </p>
           <Button asChild size="lg" className="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4">
-            <Link href="/request-a-quote">Book a Consultation</Link>
+            <Link href="/get-a-quote">Book a Consultation</Link>
           </Button>
         </div>
       </section>
